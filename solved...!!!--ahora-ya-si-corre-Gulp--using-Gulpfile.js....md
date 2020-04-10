@@ -46,4 +46,4 @@ Deploy config file missing
 [17:47:03] Finished 'styleguide' after 16 s
 [17:47:06] Finished 'styles' after 18 s
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas/web/profiles/contrib/open_social/themes/socialbase$ 
-
+ahora ya pudo ir al Sublime Text.... y cerrarlo y abrirlo de nuevo....
