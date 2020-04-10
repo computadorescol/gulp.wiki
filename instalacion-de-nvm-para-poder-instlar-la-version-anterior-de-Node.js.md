@@ -1,4 +1,4 @@
-jueves..santo ...1pm....instalo nvm en /themes/socialbase ..
+## # ## ### jueves..santo ...1pm....instalo nvm en /themes/socialbase ..
 
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas/web/profiles/contrib/open_social/themes/socialbase$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
@@ -37,7 +37,7 @@ export NVM_DIR="$HOME/.nvm"
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas/web/profiles/contrib/open_social/themes/socialba
 
 
-  >> cerré el Terminal y volvi a abrir....
+  >> **cerré el Terminal y volvi a abrir**....
 
 desde el root hice  
 
@@ -113,7 +113,7 @@ Note:
   to remove, delete, or uninstall nvm - just remove the `$NVM_DIR` folder (usually `~/.nvm`)
 
 
-       	ahora hago los pasos para instalar version node v. 11.15,0
+       	**ahora hago los pasos para instalar version node v. 11.15,0**
  
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ nvm install 11.15.0
 Downloading and installing node v11.15.0...
