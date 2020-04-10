@@ -1,4 +1,8 @@
 estos son los pasos que segui para instlalar Gulp usando Opensocial en Sublime text.
+
+### tengo que explicar que tengo instalado OpenSocial como una distro de Drupal 8.x en un local environment usando Sublime Text.
+
+
 yo tenia instalado node.js version 13.11.0 .
 OPensocial uso la version 3 de Gulp .
 por eso corria en el Terminal.
