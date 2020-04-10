@@ -1,8 +1,17 @@
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas/web/profiles/contrib/open_social/themes/socialbase$ npm install --save-dev gulp@3.9.0
+
 npm WARN deprecated minimatch@2.0.10: Please update to minimatch 3.0.2 or higher to avoid a RegExp DoS issue
+
 npm WARN deprecated minimatch@0.2.14: Please update to minimatch 3.0.2 or higher to avoid a RegExp DoS issue
-npm WARN deprecated graceful-fs@1.2.3: please upgrade to graceful-fs 4 for compatibility with current and future versions of Node.js
-npm WARN deprecated natives@1.1.6: This module relies on Node.js's internals and will break at some point. Do not use it, and update to graceful-fs@4.x.
+
+npm WARN deprecated graceful-fs@1.2.3: please upgrade to graceful-fs 4 for compatibility with current and future 
+
+versions of Node.js
+
+npm WARN deprecated natives@1.1.6: This module relies on Node.js's internals and will break at some point. Do not 
+
+use it, and update to graceful-fs@4.x.
+
 npm WARN socialbase@1.0.0 license should be a valid SPDX license expression
 
 + gulp@3.9.0
@@ -10,11 +19,18 @@ npm WARN socialbase@1.0.0 license should be a valid SPDX license expression
 
 
 updated 2 packages and audited 1198 packages in 7.211s
+
 found 7 vulnerabilities (1 low, 6 high)
+
   run `npm audit fix` to fix them, or `npm audit` for details
-ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas/web/profiles/contrib/open_social/themes/socialbase$ npm audit fix
+
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas/web/profiles/contrib/open_social/themes/socialbase$ npm audit
+
+ fix
+
 npm ERR! code ELOCKVERIFY
-npm ERR! Errors were found in your package-lock.json, run  npm install  to fix them.
+
+npm ERR! Errors were found in your package-lock.json, run  **npm install ** to fix them.
 npm ERR!     Missing: autoprefixer@^6.3.6
 npm ERR!     Missing: bootstrap-sass@^3.3.7
 npm ERR!     Missing: css-mqpacker@^5.0.1
