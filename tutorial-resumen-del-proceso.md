@@ -61,7 +61,7 @@ eso es..!
 
 vemos que no es un solo link sino mulltiples y eso es cada pagina html hay varios enlaces link.
 
-el tutorial de bluuweb, es de aficionados en comparacion con esto. ya que sollo presenta un solo <link> ja..!
+el tutorial de bluuweb, es de aficionados en comparacion con esto. ya que solo presenta un solo <link> ja..!
 
  RESUMEN 
 
@@ -74,7 +74,7 @@ un comprimido resumen de los pasos para poner a funcionar Open Social (porque op
 	3 instalar nvp para instalar la version de node.
 
 	4. gulp v  para verificar que esta instalado 
-           sino  entonces correr npm install para descargar las depemdencies de package.json
+           sino  entonces correr _npm install_ para descargar las depemdencies de package.json (este paso esta en el readme debajo de package.json pero hay que equivocarse varias veces antes de entender que hay que hacerlo. )
 
 	5. run gulp  init desde folder /socialbase para coopiar el folder /asset a folder /dist
 
