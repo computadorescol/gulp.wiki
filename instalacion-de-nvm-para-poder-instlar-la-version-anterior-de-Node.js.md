@@ -2,9 +2,9 @@
 
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/
 
-consultas/web/profiles/contrib/open_social/themes/socialbase$ curl -o- https://raw.githubusercontent.com/nvm-
+consultas/web/profiles/contrib/open_social/themes/socialbase$ 
 
-sh/nvm/v0.35.3/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
 
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
 
