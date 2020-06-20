@@ -11,10 +11,9 @@
 este es el out put completo...es largo ...
 
 
-ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas/web/profiles/contrib/open_social/themes/socialbase$ npm 
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/
 
-
-install
+consultas/web/profiles/contrib/open_social/themes/socialbase$ npm install
 
 
 npm WARN deprecated css-mqpacker@5.0.1: Package no longer supported. Contact support@npmjs.com for more info.
