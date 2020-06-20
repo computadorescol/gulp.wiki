@@ -1,6 +1,22 @@
-3pm....  y  npm install...para reinstalar todos los packages. de package.json ...😀    duracion  4 minutos...
+3pm....  y 
+
+ npm install..
+
+
+.....para reinstalar todos los packages. de package.json ...😀 
+
+   duracion  4 minutos...
+
+
 este es el out put completo...es largo ...
-ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas/web/profiles/contrib/open_social/themes/socialbase$ npm install
+
+
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas/web/profiles/contrib/open_social/themes/socialbase$ npm 
+
+
+install
+
+
 npm WARN deprecated css-mqpacker@5.0.1: Package no longer supported. Contact support@npmjs.com for more info.
 npm WARN deprecated gulp-rucksack@0.1.4: use gulp-postcss instead
 npm WARN deprecated browserslist@1.7.7: Browserslist 2 could fail on reading Browserslist >3.0 config used in other tools.
