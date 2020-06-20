@@ -1,39 +1,70 @@
 ## # ## ### jueves..santo ...1pm....instalo nvm en /themes/socialbase ..
 
-ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas/web/profiles/contrib/open_social/themes/socialbase$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/
+
+consultas/web/profiles/contrib/open_social/themes/socialbase$ curl -o- https://raw.githubusercontent.com/nvm-
+
+sh/nvm/v0.35.3/install.sh | bash
+
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+
                                  Dload  Upload   Total   Spent    Left  Speed
+
 100 13527  100 13527    0     0  45699      0 --:--:-- --:--:-- --:--:-- 45699
+
 => Downloading nvm from git to '/home/ubuntu40/.nvm'
+
 => Clonando en '/home/ubuntu40/.nvm'...
+
 remote: Enumerating objects: 290, done.
+
 remote: Counting objects: 100% (290/290), done.
+
 remote: Compressing objects: 100% (257/257), done.
+
 remote: Total 290 (delta 35), reused 97 (delta 20), pack-reused 0
+
 Recibiendo objetos: 100% (290/290), 163.27 KiB | 2.37 MiB/s, listo.
+
 Resolviendo deltas: 100% (35/35), listo.
+
 => Compressing and cleaning up git repository
 
 => Appending nvm source string to /home/ubuntu40/.bashrc
+
 => Appending bash_completion source string to /home/ubuntu40/.bashrc
+
 => You currently have modules installed globally with `npm`. These will no
+
 => longer be linked to the active version of Node when you install a new node
+
+
 => with `nvm`; and they may (depending on how you construct your `$PATH`)
+
+
 => override the binaries of modules installed with `nvm`:
 
 /home/linuxbrew/.linuxbrew/lib
+
 ├── gulp-cli@2.2.0
+
 => If you wish to uninstall them at a later point (or re-install them under your
+
 => `nvm` Nodes), you can remove them from the system Node as follows:
 
      $ nvm use system
+
      $ npm uninstall -g a_module
 
 => Close and reopen your terminal to start using nvm or run the following to use it now:
 
 export NVM_DIR="$HOME/.nvm"
+
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas/web/profiles/contrib/open_social/themes/socialba
 
 
@@ -44,6 +75,7 @@ desde el root hice
          nvm --v
 
 y si ya instaló...
+
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ nvm --v
 
 Node Version Manager (v0.35.3)
